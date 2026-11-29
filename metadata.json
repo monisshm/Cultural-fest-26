@@ -1,0 +1,6 @@
+{
+  "name": "Campus Culture",
+  "description": "Manage events, schedules, registrations, and announcements for your college cultural fest.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

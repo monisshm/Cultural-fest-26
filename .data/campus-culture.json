@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 3,
+  "nextUserId": 8,
+  "nextEventId": 13,
+  "nextUpdateId": 4,
+  "users": [
+    {
+      "id": 1,
+      "name": "Fest Administrator",
+      "username": "admin",
+      "role": "admin",
+      "salt": "7c33b762459b9d253d8b3c054fa18bc2",
+      "passwordHash": "20515bff376b5410fcaf2da7470f42bb08010119c341dc4405c14c52b04f1a7c17185bb15288c17aaa1f9db03858bd8895121686e040fa7dc407e86899093de9"
+    },
+    {
+      "id": 2,
+      "name": "Fest Organizer",
+      "username": "organizer",
+      "role": "organizer",
+      "salt": "740cc7f160dea33bae786cb5dfd20ab2",
+      "passwordHash": "2e9c41c582ea50b8d9195b6d881db97f88631470afb3c3e6714295d4bb486a432a02e80761d00912fb7cef634c2e54f2c20fb1b39f55d369cf44620b3ddb5c5d"
+    },
+    {
+      "id": 3,
+      "name": "Fest Participant",
+      "username": "participant",
+      "role": "participant",
+      "salt": "7380368d988d1ac0638f3d0728a22e3a",
+      "passwordHash": "9014a2547cee859eea3db5c430a8da154c9507bf1d839db7454c629cdba387dcf4c4ada503bcc9a3f313c1493f277f6025977f43806129d1f49b120041e7db2c"
+    },
+    {
+      "id": 4,
+      "name": "Fest Volunteer",
+      "username": "volunteer",
+      "role": "volunteer",
+      "salt": "4ec3a50021000eb72db11ef3e0aee2e1",
+      "passwordHash": "c0f3ac97998bf1a0af70960ac74e0a877a353fc596dd6fd60a81ee81fd6f35c886e0a28a03193d5896c5ec5e62d0fce364360022236d98ec9e9e011732953506"
+    },
+    {
+      "id": 5,
+      "name": "Priya Nair",
+      "username": "priya_vol",
+      "role": "volunteer",
+      "salt": "c95978392371e9313a2ef7f8134768a4",
+      "passwordHash": "483e6efd77c8053d50ae4f585273f6dfc66388c845d9beddc542845364ebae6cd60cb5fc761c9cc0d8db3572de9860e2285dbe728aa709dfb2c3ae268832473a"
+    },
+    {
+      "id": 6,
+      "name": "Arjun Menon",
+      "username": "arjun_vol",
+      "role": "volunteer",
+      "salt": "17bfa75515278fbada5b5e16e9177afc",
+      "passwordHash": "f198fd2654fd0bfa0e8a3ad11c1f9d430869c5bb51e158e75186dcc35173d94924eaa51838928f6dbbd9840399d55c04a402412c462c5a5376d4423d7becb540"
+    },
+    {
+      "id": 7,
+      "name": "Meera Krishnan",
+      "username": "meera_vol",
+      "role": "volunteer",
+      "salt": "774cc9b0382edfa185fdc6bfc44edeb4",
+      "passwordHash": "50c76eb82e790c0fd0564ba6e490dc6edce22a4b64127d9c267cd7ed6fe3af75a022dab1b5dac41e00764e4a8fdee705274cbac865efe68493fea89ec9b3e32e"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "name": "Agents in Action",
+      "category": "AI & Systems",
+      "date": "2026-12-04",
+      "start_time": "09:30",
+      "end_time": "12:30",
+      "venue": "Sector 01 · AI Hub",
+      "capacity": 120,
+      "format": "Team (2–4)",
+      "prize": "₹40,000",
+      "description": "Build, deploy, and pit autonomous intelligent agents against real-world decision workflows.",
+      "created_by": 2,
+      "seed_registrations": 74,
+      "registered_user_ids": [
+        3
+      ],
+      "assigned_volunteer_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Maze Navigator: Autonomous Rovers",
+      "category": "Robotics",
+      "date": "2026-12-04",
+      "start_time": "11:00",
+      "end_time": "14:30",
+      "venue": "Autonomous Arena",
+      "capacity": 80,
+      "format": "Squad (2–4)",
+      "prize": "₹45,000",
+      "description": "Program autonomous micro-rovers to map, solve, and race through complex maze corridors against time.",
+      "created_by": 2,
+      "seed_registrations": 58,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        6
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Build Your Own ECU Workshop",
+      "category": "Workshop",
+      "date": "2026-12-04",
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "venue": "Embedded Systems Lab",
+      "capacity": 60,
+      "format": "Individual",
+      "prize": "Lab Certificate",
+      "description": "Write, flash, and bench-test an automotive electronic control unit with live telemetry diagnostics.",
+      "created_by": 2,
+      "seed_registrations": 49,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        7
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Battle of the Bands",
+      "category": "Music",
+      "date": "2026-12-04",
+      "start_time": "18:00",
+      "end_time": "20:30",
+      "venue": "Central Amphitheatre",
+      "capacity": 180,
+      "format": "Band (3–6)",
+      "prize": "₹35,000",
+      "description": "Campus bands take the main arena stage in an electrifying live showdown for the festival crown.",
+      "created_by": 2,
+      "seed_registrations": 112,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Digital Twin VR Simulation",
+      "category": "VR & Simulation",
+      "date": "2026-12-05",
+      "start_time": "10:00",
+      "end_time": "13:00",
+      "venue": "Sector 02 · Simulation Bay",
+      "capacity": 90,
+      "format": "Squad (2–3)",
+      "prize": "₹35,000",
+      "description": "Model real-world physical systems in interactive mixed-reality twins driven live from headsets.",
+      "created_by": 2,
+      "seed_registrations": 62,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        5
+      ]
+    },
+    {
+      "id": 6,
+      "name": "3D Bioprinting Studio",
+      "category": "Workshop",
+      "date": "2026-12-05",
+      "start_time": "13:30",
+      "end_time": "16:00",
+      "venue": "Bioengineering Lab",
+      "capacity": 50,
+      "format": "Individual",
+      "prize": "Lab Certificate",
+      "description": "Hands-on fabrication of layered bio-ink scaffolds and tissue architecture calibration.",
+      "created_by": 2,
+      "seed_registrations": 41,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        6
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Street Dance Showcase",
+      "category": "Dance",
+      "date": "2026-12-05",
+      "start_time": "16:00",
+      "end_time": "18:30",
+      "venue": "Student Plaza",
+      "capacity": 120,
+      "format": "Crew (4–8)",
+      "prize": "₹30,000",
+      "description": "High-energy crew battles, precision choreography rounds, and an open freestyle cypher.",
+      "created_by": 2,
+      "seed_registrations": 84,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Drone Soccer Grand Prix",
+      "category": "Robotics",
+      "date": "2026-12-05",
+      "start_time": "17:00",
+      "end_time": "19:30",
+      "venue": "SkyDome Flight Court",
+      "capacity": 100,
+      "format": "Team (3–5)",
+      "prize": "₹50,000",
+      "description": "Caged multi-rotor strikers compete in fast-paced aerial matches inside the netted orbital dome.",
+      "created_by": 2,
+      "seed_registrations": 79,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Cognito National Tech Quiz",
+      "category": "Quiz",
+      "date": "2026-12-06",
+      "start_time": "10:00",
+      "end_time": "12:30",
+      "venue": "Main Auditorium",
+      "capacity": 200,
+      "format": "Pair (2)",
+      "prize": "₹25,000",
+      "description": "Rapid-fire rounds spanning aerospace history, frontier computing, science, and pop culture.",
+      "created_by": 2,
+      "seed_registrations": 136,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        7
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Orbital Hackathon Finals",
+      "category": "Coding",
+      "date": "2026-12-06",
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "venue": "Innovation Atrium",
+      "capacity": 150,
+      "format": "Team (2–4)",
+      "prize": "₹60,000",
+      "description": "Top finalists pitch live prototypes for climate resilience, campus mobility, and civic AI.",
+      "created_by": 2,
+      "seed_registrations": 118,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Campus Theatre Night",
+      "category": "Theatre",
+      "date": "2026-12-06",
+      "start_time": "18:00",
+      "end_time": "20:30",
+      "venue": "Arts Auditorium",
+      "capacity": 160,
+      "format": "Ensemble",
+      "prize": "₹25,000",
+      "description": "Original short plays, dramatic monologues, and stagecraft from student theatre collectives.",
+      "created_by": 2,
+      "seed_registrations": 92,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        6
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Closing Drone Light & Synth Finale",
+      "category": "Showcase",
+      "date": "2026-12-06",
+      "start_time": "20:30",
+      "end_time": "22:00",
+      "venue": "Central Amphitheatre",
+      "capacity": 300,
+      "format": "Open Pass",
+      "prize": "Mainstage Finale",
+      "description": "Synchronized aerial drone choreography paired with live modular synthesizer sets under the night sky.",
+      "created_by": 2,
+      "seed_registrations": 214,
+      "registered_user_ids": [],
+      "assigned_volunteer_ids": [
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "ticketCode": "CF26-E01-7A9C",
+      "eventId": 1,
+      "userId": 3,
+      "issuedAt": "2026-11-26 11:20:00",
+      "status": "confirmed"
+    }
+  ],
+  "updates": [
+    {
+      "id": 1,
+      "kind": "announcement",
+      "title": "Cultural Fest 26 Full 12-Event Schedule & Pass Generation Live",
+      "body": "Registrations are now open across all arenas, workshops, and cultural stages. Instant QR event passes are generated upon registration.",
+      "event_id": null,
+      "event_name": "",
+      "created_at": "2026-11-28 09:00:00"
+    },
+    {
+      "id": 2,
+      "kind": "result",
+      "title": "Orbital Hackathon Preliminary Shortlist Announced",
+      "body": "32 student engineering squads have qualified for Sunday's mainstage finals in the Innovation Atrium.",
+      "event_id": 10,
+      "event_name": "Orbital Hackathon Finals",
+      "created_at": "2026-11-27 16:45:00"
+    },
+    {
+      "id": 3,
+      "kind": "announcement",
+      "title": "Volunteer Check-in & Stage Briefing",
+      "body": "All assigned sector volunteers report 45 minutes prior to their event slot at the Central Amphitheatre desk for badge pickup.",
+      "event_id": null,
+      "event_name": "",
+      "created_at": "2026-11-25 14:15:00"
+    }
+  ],
+  "sessions": {
+    "28d90536ad3cf6a5b4ed77178b07eba0335c4f7c87e466d4ce4cba67466ed65b": {
+      "userId": 3,
+      "createdAt": 1795932436689
+    },
+    "d9518f7c7a2f215a6562856efc1b439dab7911ae58039f4efd40ea527c816eb0": {
+      "userId": 3,
+      "createdAt": 1795932594015
+    },
+    "9f6e7073479481964011b5643c2cdab7f69be996eff9a7d57fb41728a241c67b": {
+      "userId": 3,
+      "createdAt": 1795932597580
+    },
+    "43a082e7dfcbf6f9b3f03cac8cfab66bc37411c571d09a4f9453e64609e0be16": {
+      "userId": 3,
+      "createdAt": 1795932605526
+    },
+    "b4e648c025d6beafa27b1ddb08c9c9924ca9a516e3b399f5c1dedde206eb8025": {
+      "userId": 4,
+      "createdAt": 1795932605644
+    }
+  }
+}
